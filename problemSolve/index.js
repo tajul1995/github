@@ -63,7 +63,7 @@ const user2=createUser("shyam")
 
 setTimeout(() => {
   console.log("Inside timeout");
-}, 1000);
+}, 5000);
 
 // console.log("End");
 
